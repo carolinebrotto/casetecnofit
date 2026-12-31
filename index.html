@@ -365,8 +365,8 @@ mark{background:var(--yel);padding:0 .2em;border-radius:4px;color:inherit}
   <tr><td><b>S</b> · Situação</td><td>Academia com 400 alunos, usa um concorrente há 3 anos</td><td>"Estou pensando em abrir um estúdio um dia"</td></tr>
   <tr><td><b>P</b> · Dor</td><td>Inadimplência alta e cobrança feita à mão na recepção</td><td>"Só queria conhecer, está tudo funcionando"</td></tr>
   <tr><td><b>I</b> · Impacto</td><td>Calcula que perde cerca de R$ 6 mil por mês em mensalidades atrasadas</td><td>Não sabe dizer o que a dor custa</td></tr>
-  <tr><td><b>C</b> · Evento crítico</td><td>Contrato atual vence em março e quer o novo sistema antes</td><td>Sem prazo: "talvez no ano que vem"</td></tr>
-  <tr><td><b>E</b> · Decisão</td><td>A própria dona decide, com o sócio na demonstração</td><td>Quem fala é o recepcionista, sem acesso ao dono</td></tr>
+  <tr><td><b>CE</b> · Evento crítico</td><td>Contrato atual vence em março e quer o novo sistema antes</td><td>Sem prazo: "talvez no ano que vem"</td></tr>
+  <tr><td><b>D</b> · Decisão</td><td>A própria dona decide, com o sócio na demonstração</td><td>Quem fala é o recepcionista, sem acesso ao dono</td></tr>
  </tbody></table></div>
  <p class="small" style="margin-top:8px">O lead da coluna da esquerda cumpre os 5 e vira SQL. O da direita volta para a nutrição, com o motivo registrado.</p>
 
@@ -470,15 +470,15 @@ mark{background:var(--yel);padding:0 .2em;border-radius:4px;color:inherit}
 .exp .card b{font:600 12px "JetBrains Mono";color:var(--yel);display:block;margin-bottom:6px}
 
 .map{position:relative;aspect-ratio:16/10;min-height:460px;border:1px solid #3a3c42;border-radius:18px;margin-top:8px;background:linear-gradient(#3a3c42,#3a3c42) 50% 0/1px 100% no-repeat,linear-gradient(#3a3c42,#3a3c42) 0 50%/100% 1px no-repeat,#1c1d22;overflow:hidden}
-.map .gap{position:absolute;left:30%;right:2%;top:3%;height:34%;border:1.5px dashed var(--yel);border-radius:14px;background:repeating-linear-gradient(135deg,rgba(243,233,122,.08) 0 8px,transparent 8px 16px);padding:12px 16px;display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.map .gap{position:absolute;left:51%;right:1.5%;top:2%;height:46%;border:1.5px dashed var(--yel);border-radius:14px;background:repeating-linear-gradient(135deg,rgba(243,233,122,.08) 0 8px,transparent 8px 16px);padding:12px 16px;display:flex;flex-direction:column;align-items:flex-end;text-align:right}
 .map .gap b{font:600 16px "Inter Tight";color:var(--yel)}.map .gap span{font-size:13.5px;color:#d9d6cf;max-width:280px}
 .map .crowd{position:absolute;left:6%;right:6%;top:58%;bottom:10%;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid #3a3c42}
 .map .crowd span{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);font:600 11px "JetBrains Mono";color:#8d8b86;white-space:nowrap}
 .map .mv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.tip-arr{position:absolute;left:52%;top:31%;transform:translate(-50%,-100%);width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:11px solid var(--yel)}
+.tip-arr{position:absolute;left:80%;top:31%;transform:translate(-50%,-100%);width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:11px solid var(--yel)}
 .map .ax{position:absolute;font:600 11px "JetBrains Mono";color:#8d8b86}
-.ax.y1{left:12px;top:10px}.ax.y2{left:12px;bottom:10px}.ax.x1{right:12px;top:calc(50% + 6px)}.ax.x2{right:12px;top:calc(50% - 20px)}
-.ax.x1{left:12px;right:auto}
+.ax.y1{left:calc(50% - 8px);top:10px;transform:translateX(-100%)}.ax.y2{left:calc(50% - 8px);bottom:10px;transform:translateX(-100%)}.ax.x1{left:12px;bottom:10px;top:auto}.ax.x2{right:12px;bottom:10px;top:auto}
+.map .q{position:absolute;font:600 11px "JetBrains Mono";color:#6f6d69}.ql1{left:12px;top:30px}.ql2{left:12px;top:calc(50% + 12px)}.ql3{left:calc(50% + 12px);top:calc(50% + 12px)}
 .dot{position:absolute;transform:translate(-50%,-50%);all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:99px;background:#2c2f36;border:1px solid #4a4d55;font:600 14px "Inter Tight";color:#f4f2ee;white-space:nowrap;transition:transform .2s,background .2s}
 .dot{position:absolute;transform:translate(-50%,-50%);left:var(--x);top:var(--y)}
 @media(max-width:700px){.dot{left:var(--mx);top:var(--my)}}
@@ -531,7 +531,7 @@ mark{background:var(--yel);padding:0 .2em;border-radius:4px;color:inherit}
  <div class="step"><span class="n">2</span><h3>Princípios deste bloco</h3></div>
  <div class="prin">
   <div><b>Posicionar a partir do que já existe</b><span>Antes de propor, olhar como a Tecnofit se comunica hoje, o que o mercado diz dela e o que os concorrentes fazem.</span></div>
-  <div><b>Categoria na língua do comprador</b><span>Dono de academia procura "sistema para academia". A diferença vem da promessa, não de um nome novo de categoria.</span></div>
+  <div><b>Nem "sistema", nem "ecossistema"</b><span>"Sistema" puxa para software e "ecossistema" é vago para o dono de academia. "Ponta a ponta" carrega a ideia. "Sistema para academia" fica para busca e anúncios, onde o comprador usa o termo.</span></div>
   <div><b>O CS cuida da relação; o marketing, da escala</b><span>O marketing cuida da comunicação da jornada pós-venda em escala e leva a voz do cliente para Produto.</span></div>
  </div>
 
@@ -540,7 +540,7 @@ mark{background:var(--yel);padding:0 .2em;border-radius:4px;color:inherit}
  <p class="sub">3.1 Diagnóstico por canal</p>
  <p>Comecei olhando os canais em que a Tecnofit conversa com o mercado hoje.</p>
  <div class="chan">
-  <div class="card"><span class="tag">Site</span><div><span class="lab">HOJE</span><p>A manchete fala de controle ("Tenha o controle completo do seu negócio fitness"), seguida de seis blocos de funcionalidades. Os cases aparecem só no meio da página e a navegação não ajuda a entender o produto.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Ajustar o posicionamento para crescimento e tornar o site gostoso de navegar: uma demonstração interativa do produto, entrada por tipo de negócio e cases fáceis de achar.</p></div></div>
+  <div class="card"><span class="tag">Site</span><div><span class="lab">HOJE</span><p>A manchete fala de controle ("Tenha o controle completo do seu negócio fitness"), seguida de seis blocos de funcionalidades. Os cases aparecem só no meio da página e a navegação não ajuda a entender o produto.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Levar a promessa do controle ao crescimento, de ponta a ponta e tornar o site gostoso de navegar: uma demonstração interativa do produto, entrada por tipo de negócio e cases fáceis de achar.</p></div></div>
   <div class="card"><span class="tag">Anúncios</span><div><span class="lab">HOJE</span><p>Pouquíssimos anúncios ativos na Biblioteca de Anúncios da Meta (dois, na minha consulta). Eles batem numa dor só, a evasão de alunos depois do pico de matrículas de janeiro, e um deles ainda tinha prazo de oferta vencido no ar.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Ampliar: criativos para mais dores (inadimplência, operação manual, expansão de unidades), por tier e com cases em vídeo.</p></div></div>
   <div class="card"><span class="tag">Instagram</span><div><span class="lab">HOJE</span><p>Vitrine de funcionalidades, em tom institucional. O quadro "Quem faz", com clientes reais, é o formato com mais potencial.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Dar protagonismo a clientes e creators do setor contando como cresceram.</p></div></div>
   <div class="card"><span class="tag">YouTube e podcast</span><div><span class="lab">HOJE</span><p>Cerca de 6,8 mil inscritos e mais de 400 vídeos, com a série "Tecnofit na Prática" e o podcast Giro Fit, apresentado pelo CEO, sobre histórias de crescimento. O caminho é bom; a execução ainda pode prender mais.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Criar uma escola de gestão em vídeo: um curso curto, de uns 5 episódios, que depois vira material de nutrição e de onboarding.</p></div></div>
@@ -560,35 +560,35 @@ mark{background:var(--yel);padding:0 .2em;border-radius:4px;color:inherit}
  <p style="margin-top:12px">O primeiro passo do posicionamento é escolher uma descrição e um número, e usar os mesmos em todos os canais.</p>
 
  <p class="sub">3.3 Matriz competitiva</p>
- <p>Dois eixos: para quem cada player vende e o que ele promete. Clique em um player para abrir a análise.</p>
+ <p>Para chegar ao posicionamento, analisei quatro players e coloquei cada um numa matriz de dois eixos. <b>Vertical:</b> o que promete, de só controle da operação até controle e crescimento. <b>Horizontal:</b> quem consegue atender, de um perfil de negócio até qualquer formato e tamanho. Clique em um player para abrir a análise.</p>
  <div class="map" id="map">
-  <div class="gap"><b>Espaço vazio</b><span>Crescimento como promessa, para independentes e redes, no Brasil</span></div>
-  <div class="crowd"><span>Concentração: todos prometem gestão</span></div>
-  <svg class="mv" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="52" y1="69" x2="52" y2="31" stroke="#f3e97a" stroke-width="2" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/></svg>
-  <span class="tip-arr" aria-hidden="true"></span><span class="ax y1">promete crescimento do negócio ↑</span><span class="ax y2">↓ promete gestão da operação</span>
-  <span class="ax x1">← estúdios e pequenos</span><span class="ax x2">grandes redes →</span>
+  <div class="gap"><b>Ponta a ponta · vazio</b><span>Controle e crescimento, para qualquer formato e tamanho</span></div>
+  <div class="q ql1">crescimento para um nicho</div><div class="q ql2">controle para um perfil</div><div class="q ql3">controle para todos</div>
+  <svg class="mv" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="80" y1="74" x2="80" y2="31" stroke="#f3e97a" stroke-width="2" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/></svg>
+  <span class="tip-arr" aria-hidden="true"></span><span class="ax y1">↑ controle e crescimento</span><span class="ax y2">↓ só controle</span>
+  <span class="ax x1">← um perfil</span><span class="ax x2">qualquer formato →</span>
   <div id="dots"></div>
  </div>
  <div class="grid3" style="margin-top:16px">
-  <div class="card"><h4>Onde estão os players</h4><p>Next e Evo, ambos da ABC Fitness, dividem o mercado por porte e prometem gestão. A Pacto fica no meio, com foco em vendas.</p></div>
-  <div class="card"><h4>Onde está o gap</h4><p>Quem promete crescimento (Mindbody, Glofox) é estrangeiro e focado em estúdios. No Brasil, ninguém ocupa essa promessa para todos os portes.</p></div>
-  <div class="card" style="background:var(--yel);color:var(--ink)"><h4>Onde a Tecnofit entra</h4><p>Hoje ela está no meio da concentração, falando de controle e funcionalidades. Já atende todos os portes e tem cases de crescimento: é a mais preparada para subir para o espaço vazio.</p></div>
+  <div class="card"><h4>Onde estão os players</h4><p>Cada um atende bem um perfil: Next as pequenas e médias, Evo as grandes redes (ambos da ABC Fitness), Mindbody e Glofox os estúdios. A Pacto atende várias modalidades, mas ainda sem marca forte.</p></div>
+  <div class="card"><h4>Onde está o gap</h4><p>Ninguém acompanha o negócio de ponta a ponta, do personal que começa à rede que expande, prometendo controle e crescimento juntos.</p></div>
+  <div class="card" style="background:var(--yel);color:var(--ink)"><h4>Onde a Tecnofit entra</h4><p>Já atende todos os formatos (Gym, Box, Studio e Personal) e tem cases de crescimento. Falta a promessa subir: do controle ao crescimento.</p></div>
  </div>
 
  <p class="sub">3.4 A proposta de posicionamento</p>
  <div class="prop">
   <span class="mono">A PROPOSTA</span>
-  <p>A Tecnofit é o sistema de gestão fitness que faz o negócio crescer, porque conecta <em>quem gere</em>, <em>quem ensina</em> e <em>quem treina</em> na mesma plataforma.</p>
+  <p>A Tecnofit é a parceira de ponta a ponta do negócio fitness: dá o controle da operação e acompanha o crescimento, em qualquer formato e tamanho, conectando <em>quem gere</em>, <em>quem ensina</em> e <em>quem treina</em>.</p>
  </div>
  <div class="grid2" style="margin-top:18px;align-items:center">
   <div>
-   <h4 style="font-size:19px;margin-bottom:10px">É o ecossistema que o case pede, sem usar a palavra</h4>
+   <h4 style="font-size:19px;margin-bottom:10px">É o ecossistema que o case pede, sem usar a palavra (nem "sistema")</h4>
    <ul>
-    <li><b>O comprador não busca esse termo.</b> Dono de academia procura "sistema para academia".</li>
+    <li><b>"Sistema" puxa para software.</b> Reduz a Tecnofit a uma ferramenta.</li><li><b>O comprador não busca "ecossistema".</b></li>
     <li><b>É vago.</b> "Ecossistema" não diz o que o produto entrega.</li>
     <li><b>Todo mundo usa.</b> Não diferencia ninguém.</li>
    </ul>
-   <p>Em vez de nomear, a comunicação mostra o ecossistema funcionando: as três pontas conectadas.</p>
+   <p>"Ponta a ponta" e as três pontas conectadas dizem o mesmo, de um jeito que o dono de academia entende.</p>
   </div>
   <div class="ecow"><span class="e1"><b>Quem gere</b>vendas, cobrança, relatórios</span><span class="e2"><b>Quem ensina</b>treinos e agenda</span><span class="e3"><b>Quem treina</b>app, check-in, evolução</span><span class="e0">Tecnofit</span>
   <svg class="eco" viewBox="0 0 420 300" role="img" aria-label="Gestor, professor e aluno conectados pela plataforma">
@@ -604,7 +604,7 @@ mark{background:var(--yel);padding:0 .2em;border-radius:4px;color:inherit}
   <div class="card"><span class="lab">VALOR</span><p>Crescer: mais alunos que ficam, mais receita, novas unidades, menos operação manual.</p></div>
   <div class="card"><span class="lab">PROVAS</span><p>SuperForce de 5 para 15 unidades; Mobilize de 6 para 70 alunos; 48 PRO com +51,4% de faturamento.</p></div>
   <div class="card"><span class="lab">MELHOR CLIENTE (HIPÓTESE)</span><p>Negócios fitness em crescimento: independentes de médio porte e redes abrindo unidades.</p></div>
-  <div class="card"><span class="lab">CATEGORIA</span><p>"Sistema de gestão fitness": a língua do comprador.</p></div>
+  <div class="card"><span class="lab">CATEGORIA</span><p>"Gestão fitness de ponta a ponta".</p></div>
  </div>
 
  <p class="sub">3.5 A mensagem por tier</p>
@@ -617,7 +617,7 @@ mark{background:var(--yel);padding:0 .2em;border-radius:4px;color:inherit}
  <p class="sub">3.6 Na prática: um exemplo de landing page</p>
  <p>Para mostrar como o posicionamento e a mensagem por tier viram comunicação, simulei uma nova página inicial. Primeiro, a primeira dobra, o que aparece antes de rolar a página:</p>
  <div class="mock">
-  <span class="pill"><i></i>Sistema de gestão fitness · academias, estúdios e personal</span>
+  <span class="pill"><i></i>Gestão fitness de ponta a ponta · academias, estúdios e personal</span>
   <h4>Tecnologia para cuidar do seu negócio e de <em>quem treina nele</em>.</h4>
   <p>Venda mais planos, mantenha seus alunos por perto e receba em dia. Gestão, cobrança, treinos e app do aluno numa só plataforma.</p>
   <div class="btns"><span style="background:var(--yel);color:#1d1f1d">Quero ver como é por dentro</span><span style="border:1px solid #5a5c59">Testar grátis</span><span style="color:#cfd0cc">★ App do aluno · nota 4,9</span></div>
@@ -684,18 +684,18 @@ mark{background:var(--yel);padding:0 .2em;border-radius:4px;color:inherit}
 <script>
 {
 const P=[
- {n:'Tecnofit hoje',c:'#f3e97a',x:52,y:74,cls:'now',s:'Sistema com muitas funcionalidades',good:['Soluções por formato: Gym, Box, Studio e Personal','App do aluno com nota 4,9','Cases de crescimento com número','Pagamentos integrados (Tecnofit Way)','Reclame Aqui 8,1, reputação Ótima'],bad:['Comunica funcionalidades e preço','Descrição e número de clientes diferentes em cada canal','O ecossistema não aparece na comunicação','Poucos anúncios ativos, numa dor só'],perc:'Sistema completo, bem avaliado pelo aluno e com bom atendimento. A marca é lembrada por controle e funcionalidades, não pelo crescimento que gera.'},
- {n:'ABC Next',c:'#c9b8f0',x:22,y:70,s:'Simplicidade para pequenos e médios',good:['Marketing guiado por dor, como inadimplência','Autoridade, com mentoria de Joel Jota','Braço educacional: Next Fit Academy','Base de cerca de 20 mil clientes no Brasil'],bad:['Foco em pequenas e médias academias','Relatos públicos de multa de rescisão de 50%','Agora parte de um grupo global, o que pode gerar dúvida em clientes'],perc:'O sistema popular e simples do pequeno gestor. Nas reclamações, aparece como contrato rígido e pouco flexível.'},
- {n:'ABC Evo',c:'#a9d3f0',x:84,y:68,s:'Gestão para grandes redes',good:['Atende grandes redes, como Bodytech e Bio Ritmo','Relatórios e automações de comunicação'],bad:['Distante do independente e do estúdio'],perc:'O sistema robusto das grandes redes. Para o independente, parece caro e grande demais.'},
- {n:'Pacto',c:'#f1d3bf',x:66,y:52,s:'Sistema completo com foco em vendas',good:['Vendas e relacionamento com o aluno','Atende várias modalidades'],bad:['Pouca diferenciação de marca percebida','Sem reputação definida no Reclame Aqui (19 reclamações no período)'],perc:'Mais um sistema completo, sem um traço de marca que o comprador consiga repetir.'},
- {n:'Mindbody e Glofox',c:'#dcd9a6',x:17,y:20,mx:24,my:9,s:'Referências de fora: crescimento',good:['Mindbody: marketplace que dá exposição aos estúdios','Glofox: app com a marca do estúdio e conteúdo de comunidade','Ambos prometem crescimento, não só gestão'],bad:['Pouca presença no Brasil','Focados em estúdios'],perc:'Plataformas para fazer o estúdio crescer. Referência de posicionamento, mas quase ausentes no Brasil.'},
- {n:'Tecnofit proposta',c:'#151515',x:52,y:22,cls:'goal',s:'Sistema que faz o negócio crescer',good:['Promessa de crescimento para todos os portes','Ecossistema mostrado na prática: quem gere, quem ensina, quem treina','Cases com número por tier'],bad:['Exige alinhar a mensagem em todos os canais','Exige provas de crescimento atualizadas'],perc:'Onde a Tecnofit quer ser percebida: o sistema brasileiro que ajuda o negócio fitness a crescer, de qualquer tamanho.'}
+ {n:'Tecnofit hoje',c:'#f3e97a',x:80,y:78,mx:78,my:80,gap:'A promessa ainda é controle e funcionalidades',cls:'now',s:'Sistema com muitas funcionalidades',good:['Soluções por formato: Gym, Box, Studio e Personal','App do aluno com nota 4,9','Cases de crescimento com número','Pagamentos integrados (Tecnofit Way)','Reclame Aqui 8,1, reputação Ótima'],bad:['Comunica funcionalidades e preço','Descrição e número de clientes diferentes em cada canal','O ecossistema não aparece na comunicação','Poucos anúncios ativos, numa dor só'],perc:'Sistema completo, bem avaliado pelo aluno e com bom atendimento. A marca é lembrada por controle e funcionalidades, não pelo crescimento que gera.'},
+ {n:'ABC Next',c:'#c9b8f0',x:20,y:66,gap:'Só pequenas e médias; rede é outro produto da ABC',s:'Simplicidade para pequenos e médios',good:['Marketing guiado por dor, como inadimplência','Autoridade, com mentoria de Joel Jota','Braço educacional: Next Fit Academy','Base de cerca de 20 mil clientes no Brasil'],bad:['Foco em pequenas e médias academias','Relatos públicos de multa de rescisão de 50%','Agora parte de um grupo global, o que pode gerar dúvida em clientes'],perc:'O sistema popular e simples do pequeno gestor. Nas reclamações, aparece como contrato rígido e pouco flexível.'},
+ {n:'ABC Evo',c:'#a9d3f0',x:30,y:86,mx:32,gap:'Não acompanha quem está começando',s:'Gestão para grandes redes',good:['Atende grandes redes, como Bodytech e Bio Ritmo','Relatórios e automações de comunicação'],bad:['Distante do independente e do estúdio'],perc:'O sistema robusto das grandes redes. Para o independente, parece caro e grande demais.'},
+ {n:'Pacto',c:'#f1d3bf',x:62,y:62,gap:'Ainda precisa construir marca',s:'Sistema completo com foco em vendas',good:['Vendas e relacionamento com o aluno','Atende várias modalidades'],bad:['Pouca diferenciação de marca percebida','Sem reputação definida no Reclame Aqui (19 reclamações no período)'],perc:'Mais um sistema completo, sem um traço de marca que o comprador consiga repetir.'},
+ {n:'Mindbody e Glofox',c:'#dcd9a6',x:22,y:18,mx:26,my:12,gap:'Focados em estúdio, pouca presença no Brasil',s:'Referências de fora: crescimento',good:['Mindbody: marketplace que dá exposição aos estúdios','Glofox: app com a marca do estúdio e conteúdo de comunidade','Ambos prometem crescimento, não só gestão'],bad:['Pouca presença no Brasil','Focados em estúdios'],perc:'Plataformas para fazer o estúdio crescer. Referência de posicionamento, mas quase ausentes no Brasil.'},
+ {n:'Tecnofit proposta',c:'#151515',x:80,y:24,mx:78,cls:'goal',gap:'O espaço vazio da matriz',s:'Parceira de ponta a ponta do negócio fitness',good:['Controle da operação e crescimento na mesma promessa','Quem gere, quem ensina e quem treina conectados','Cases de crescimento com número, um por tier'],bad:['Exige alinhar a mensagem em todos os canais','Exige provas de crescimento atualizadas'],perc:'Onde a Tecnofit quer ser percebida: a parceira que dá controle e acompanha o crescimento do negócio fitness, de qualquer formato e tamanho.'}
 ];
 const g=document.getElementById('dots'),ov=document.getElementById('ov'),box=document.getElementById('box');
 const esc=t=>String(t).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 g.innerHTML=P.map((p,i)=>`<button class="dot ${p.cls||''}" style="--x:${p.x}%;--y:${p.y}%;--mx:${p.mx??Math.min(Math.max(p.x,24),76)}%;--my:${p.my??p.y}%" data-i="${i}" aria-haspopup="dialog"><i style="background:${p.c}"></i><span>${esc(p.n)}<small>${esc(p.s)}</small></span></button>`).join('');
 let last=null;
-function open(i){const p=P[i];last=document.activeElement;box.innerHTML=`<button class="x" id="cls">Fechar</button><span class="ini" style="display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:${p.c};font:600 16px 'Inter Tight'">${esc(p.n.slice(0,2))}</span><h3 id="ovt" style="margin-top:12px">${esc(p.n)}</h3><p style="color:#5d5b57">${esc(p.s)}</p><div class="row"><div><h4>Faz bem</h4><ul>${p.good.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Não faz bem</h4><ul>${p.bad.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div><div class="row"><div style="grid-column:1/-1"><h4>Como é percebido</h4><p>${esc(p.perc)}</p></div></div>`;ov.classList.add('on');document.getElementById('cls').focus();document.getElementById('cls').onclick=close}
+function open(i){const p=P[i];last=document.activeElement;box.innerHTML=`<button class="x" id="cls">Fechar</button><span class="ini" style="display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:${p.c};font:600 16px 'Inter Tight'">${esc(p.n.slice(0,2))}</span><h3 id="ovt" style="margin-top:12px">${esc(p.n)}</h3><p style="color:#5d5b57">${esc(p.s)}</p><div class="row"><div><h4>Faz bem</h4><ul>${p.good.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Não faz bem</h4><ul>${p.bad.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div><div class="row"><div><h4>Como é percebido</h4><p>${esc(p.perc)}</p></div><div style="background:#fbf6c9"><h4>Gap</h4><p>${esc(p.gap||"")}</p></div></div>`;ov.classList.add('on');document.getElementById('cls').focus();document.getElementById('cls').onclick=close}
 function close(){ov.classList.remove('on');last&&last.focus()}
 g.addEventListener('click',e=>{const b=e.target.closest('.dot');if(b)open(+b.dataset.i)});
 ov.addEventListener('click',e=>{if(e.target===ov)close()});
