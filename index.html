@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Tecnofit · Apêndice</title>
+<meta name="claude:search" content="Apêndice navegável de um case de Head de Marketing para um SaaS de gestão fitness. Explica premissas, plano de 30 dias, alinhamento entre marketing e vendas, posicionamento, matriz competitiva clicável, um exemplo de landing page e o papel do marketing em churn e expansão. Visual editorial organizado como uma ficha de treino, com ilustrações de academia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f2ee;--ink:#151515;--mute:#5d5b57;--rule:#d9d5cd;--lil:#dccbe8;--oli:#dcd9a6;--pea:#f1d3bf;--dk:#17181c;--dk2:#23252b;--acc:#ff5a36;--card:#fbfaf7;--yel:#f3e97a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(34px,5vw,54px);font-weight:600}
+h3{font-size:24px;font-weight:600;margin:48px 0 14px}
+h4{font-size:17px;font-weight:600;margin:0 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.02em}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.lead{font-size:19px;max-width:64ch}
+.small{font-size:14px;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.card{background:var(--card);border-radius:16px;padding:22px}
+.card p,.card li{font-size:15.5px}
+.card p:last-child{margin-bottom:0}
+ul,ol{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px;max-width:72ch}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card)}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border:1px solid #e4e0d8}
+th{font:600 14px "Inter Tight";background:rgba(0,0,0,.04)}
+.step{display:flex;gap:14px;align-items:baseline;margin:56px 0 18px;padding-top:22px;border-top:2px solid currentColor}
+.step .n{font:600 13px "JetBrains Mono";padding:4px 10px;border:1.5px solid currentColor;border-radius:99px;flex:none}
+.step h3{margin:0;font-size:clamp(24px,3vw,30px)}
+.ask{font-size:19px;max-width:70ch;padding:22px 24px;border-radius:16px;background:rgba(255,255,255,.45)}
+.prin{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.prin div{border-left:3px solid currentColor;padding:4px 0 4px 16px}
+.prin b{display:block;font-family:"Inter Tight";font-size:17px;margin-bottom:4px}
+.prin span{font-size:15.5px}
+.sub{font:600 20px "Inter Tight";margin:36px 0 12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(244,242,238,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav .in{display:flex;gap:4px;align-items:center;overflow-x:auto;padding:10px max(5vw,16px);max-width:none}
+nav a{flex:none;text-decoration:none;font:500 14px Inter;padding:8px 14px;border-radius:99px}
+nav a:hover,nav a:focus-visible{background:var(--ink);color:var(--bg);outline:none}
+nav .me{font:600 14px "Inter Tight";margin-right:8px;flex:none}
+</style>
+<nav aria-label="Seções"><div class="in"><span class="me">Ficha · Case Tecnofit</span><a href="#inicio">Início</a><a href="#avaliacao">Avaliação física</a><a href="#treino-a">Treino A</a><a href="#treino-b">Treino B</a><a href="#treino-c">Treino C</a><a href="#fontes">Fontes</a></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(38px,4.8vw,64px);font-weight:600;letter-spacing:-.03em;margin:0 0 20px}
+.hero h1 span{display:block;color:var(--mute);font-weight:500}
+.howto{display:grid;gap:12px;margin:24px 0 14px;padding:0;list-style:none}
+.howto li{display:flex;gap:14px;align-items:flex-start;margin:0}
+.howto i{font:600 13px "JetBrains Mono";font-style:normal;flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center}
+.stage{position:relative;width:100%;max-width:560px;justify-self:center;padding-top:8px}
+.stage svg{display:block;width:100%;height:auto;position:relative;z-index:2}
+.typing{animation:type 1.2s steps(16) .3s both}
+@keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.led{animation:led .5s steps(2) 1.4s infinite}
+@keyframes led{50%{opacity:.2}}
+.slot{position:relative;z-index:1;margin:-6px 0 0 34%;width:62%;overflow:hidden;padding:0 6px 10px}
+.paper{background:var(--card);border:2px solid var(--ink);border-top:0;border-radius:0 0 6px 6px;padding:18px 16px 10px;box-shadow:5px 5px 0 var(--ink);animation:print 8.5s ease-in-out 1.4s infinite both}
+@keyframes print{0%{transform:translateY(-102%)}28%{transform:translateY(0)}76%{transform:translateY(0)}90%,100%{transform:translateY(-102%)}}
+.slot:hover .paper,.paper:focus-within{animation-play-state:paused}
+.paper .hd{display:flex;justify-content:space-between;gap:8px;font:600 11px "JetBrains Mono";letter-spacing:.04em;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.paper .who{font:400 11px "JetBrains Mono";color:var(--mute);margin:8px 0 4px;line-height:1.5}
+.paper a{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;text-decoration:none;padding:10px 6px;border-bottom:1px dashed #b9b4aa;border-radius:4px}
+.paper a:last-child{border-bottom:0}
+.paper a .chk{width:16px;height:16px;border:1.5px solid var(--ink);border-radius:3px}
+.paper a b{display:block;font:600 15px "Inter Tight"}
+.paper a span{display:block;font-size:13px;color:var(--mute);line-height:1.35}
+.paper a em{font-style:normal;font:600 13px "JetBrains Mono"}
+.paper a:hover,.paper a:focus-visible{background:var(--ink);color:var(--bg);outline:none}
+.paper a:hover span,.paper a:focus-visible span{color:#cfccc5}
+.paper a:hover .chk,.paper a:focus-visible .chk{border-color:var(--yel);background:var(--yel)}
+.paper .tip{font:400 11px "JetBrains Mono";color:var(--mute);text-align:right;margin-top:6px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.slot{margin-left:12%;width:84%}}
+</style>
+<header class="band" id="inicio"><div class="in">
+ <div class="hero">
+  <div>
+   <h1>Material de apoio<span>Apresentação Case</span></h1>
+   <p class="lead">Essa é uma página navegável que aprofunda e detalha cada bloco proposto.</p>
+  </div>
+  <div class="stage">
+   <svg viewBox="-16 0 616 250" aria-hidden="true">
+    <rect x="10" y="64" width="170" height="112" rx="10" fill="#fbfaf7" stroke="#151515" stroke-width="2.5"/>
+    <rect x="22" y="76" width="146" height="84" rx="4" fill="#17181c"/>
+    <g class="typing"><text x="32" y="104" font-family="JetBrains Mono,monospace" font-size="12" fill="#f3e97a">$ imprimir ficha</text></g>
+    <rect x="32" y="116" width="80" height="4" rx="2" fill="#5d5b57"/><rect x="32" y="128" width="110" height="4" rx="2" fill="#3a3c42"/>
+    <path d="M0 176 H190 L200 188 H-10 Z" fill="#fbfaf7" stroke="#151515" stroke-width="2.5" transform="translate(0 0)"/>
+    <path d="M190 182 C 205 182, 205 214, 222 214" fill="none" stroke="#151515" stroke-width="2" stroke-dasharray="3 4"/>
+    <rect x="250" y="34" width="300" height="46" rx="8" fill="#fbfaf7" stroke="#151515" stroke-width="2.5"/>
+    <rect x="270" y="48" width="260" height="8" rx="4" fill="#e9e6e0"/>
+    <rect x="222" y="74" width="356" height="150" rx="22" fill="#dccbe8" stroke="#151515" stroke-width="2.5"/>
+    <circle class="led" cx="546" cy="106" r="7" fill="#ff5a36"/>
+    <rect x="252" y="100" width="120" height="6" rx="3" fill="#151515" opacity=".7"/>
+    <rect x="252" y="114" width="80" height="6" rx="3" fill="#151515" opacity=".35"/>
+    <rect x="236" y="208" width="328" height="14" rx="7" fill="#151515"/>
+   </svg>
+   <div class="slot">
+    <nav class="paper" aria-label="Índice">
+     <div class="hd"><span>FICHA DE TREINO</span><span>TECNOFIT · 2027</span></div>
+     <p class="who">Candidata: Caroline Brotto<br>Objetivo: triplicar em 3 anos</p>
+     <a href="#avaliacao"><i class="chk"></i><div><b>Avaliação física</b><span>Tese e premissas</span></div><em>→</em></a>
+     <a href="#treino-a"><i class="chk"></i><div><b>Treino A · Bloco 1</b><span>Estancar a queda de MQLs</span></div><em>→</em></a>
+     <a href="#treino-b"><i class="chk"></i><div><b>Treino B · Bloco 2</b><span>Alinhar marketing e vendas</span></div><em>→</em></a>
+     <a href="#treino-c"><i class="chk"></i><div><b>Treino C · Bloco 3</b><span>Posicionamento, churn e expansão</span></div><em>→</em></a>
+     <p class="tip">clique para abrir</p>
+    </nav>
+   </div>
+  </div>
+ </div>
+</div></header>
+
+<style>
+.conn{margin-top:56px;padding:22px;border-radius:18px;border:2px dashed currentColor}
+.conn .mono{display:block;margin-bottom:14px}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px}
+.flow .node{flex:1 1 200px;border-radius:12px;padding:14px 16px;background:rgba(255,255,255,.55);text-decoration:none}
+.flow .node b{display:block;font-family:"Inter Tight";font-size:15px;margin-bottom:2px}
+.flow .node span{font-size:14.5px}
+.flow .here{background:var(--ink);color:var(--bg)}
+.flow .arr{align-self:center;font:600 22px "Inter Tight";flex:none}
+#treino-c .flow .node{background:rgba(255,255,255,.07)}#treino-c .flow .here{background:var(--yel);color:var(--ink)}
+</style>
+
+<style>
+#avaliacao{background:var(--lil)}
+.bars{display:grid;gap:18px;margin-top:10px}
+.brow b{font:600 15px "Inter Tight";display:block;margin-bottom:6px}
+.bar{display:flex;height:46px;border-radius:10px;overflow:hidden;font-size:13.5px;font-weight:600}
+.bar span{display:flex;align-items:center;padding:0 10px;white-space:nowrap;overflow:hidden}
+.prem{display:grid;gap:14px;counter-reset:p}
+.prem .card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px}
+.prem .num{font:600 30px "Inter Tight";width:44px}
+.bow{width:100%;height:auto}
+.bow path{fill:none;stroke:var(--ink);stroke-width:1.4}
+.bow text{font:500 13px Inter;fill:var(--ink)}
+
+.formula{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px}
+.formula .f{background:var(--card);border-radius:12px;padding:12px 16px;font:600 17px "Inter Tight";text-align:center}
+.formula .f small{display:block;font:400 12.5px Inter;color:var(--mute);margin-top:2px}
+.formula .f.res{background:transparent;border:2px solid var(--ink)}
+.formula .f.acc{background:var(--acc)}.formula .f.acc small{color:#3b1c12}
+.formula .f.ink{background:var(--ink);color:var(--bg)}.formula .f.ink small{color:#bdbab3}
+.formula .op{font:600 26px "Inter Tight"}
+.scen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:6px}
+.scen .mono{display:block;margin-bottom:8px}
+.scen .eq{font:600 clamp(22px,2.6vw,30px) "Inter Tight";margin:10px 0 4px;letter-spacing:-.01em}
+.scen .eq b{padding:0 .15em;border-radius:6px}.scen .eq .hi{background:var(--ink);color:var(--bg)}.scen .eq .ac{background:var(--acc)}
+mark{background:var(--yel);padding:0 .2em;border-radius:4px;color:inherit}
+.src summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:16px}
+.src summary::-webkit-details-marker{display:none}
+.src summary .mono::after{content:" ＋"}.src[open] summary .mono::after{content:" －"}
+</style>
+<section class="band" id="avaliacao"><div class="in">
+ <span class="mono">AVALIAÇÃO FÍSICA</span>
+ <h2 style="margin-top:10px">A tese e as premissas.</h2>
+ <p class="lead" style="margin-top:14px">Antes de qualquer treino, a avaliação. Esse é o ponto de vista que orienta o plano inteiro e as condições que eu adotei para trabalhar considerando que não tenho dados internos.</p>
+
+ <div class="step"><span class="n">1</span><h3>A tese central</h3></div>
+ <p class="ask"><b>Para triplicar, não dá para olhar só para aquisição. O crescimento exponencial vem do pós-venda.</b></p>
+ <p style="margin-top:20px">A receita de um ano para o outro funciona assim:</p>
+ <div class="formula">
+  <span class="f res">Receita do próximo ano</span><span class="op">=</span><span class="f">Receita de hoje</span><span class="op">−</span><span class="f">Churn<small>o que sai</small></span><span class="op">+</span><span class="f acc">Expansão<small>o que cresce na base</small></span><span class="op">+</span><span class="f ink">Aquisição<small>o que entra de novo</small></span>
+ </div>
+ <p style="margin-top:18px">Para ver o peso de cada parte, imagine uma receita de 100 hoje. Para crescer os 44% do ano, ela precisa chegar a 144. Dois caminhos para a mesma meta (números ilustrativos):</p>
+ <div class="scen">
+  <div class="card"><span class="mono">CAMINHO A · OLHANDO SÓ PARA AQUISIÇÃO</span><p>A empresa perde 20% da base no ano e não vende nada a mais para quem já é cliente.</p><p class="eq">144 = 100 − <b>20</b> + <b>0</b> + <b class="hi">64</b></p><p class="small">A aquisição precisa trazer 64.</p></div>
+  <div class="card"><span class="mono">CAMINHO B · OLHANDO O SISTEMA</span><p>O churn cai para 10% e os clientes compram mais (upgrade de plano, novos módulos), somando 15.</p><p class="eq">144 = 100 − <b>10</b> + <b class="ac">15</b> + <b class="hi">39</b></p><p class="small">A aquisição precisa trazer só 39.</p></div>
+ </div>
+ <p style="margin-top:16px">A meta é a mesma, mas no caminho B a aquisição precisa entregar cerca de 40% menos. Cada ponto de churn que cai é um ponto de aquisição que não precisa ser comprado. Por isso o plano trata primeiro o problema urgente (a queda de MQLs) e depois o que triplica (a base).</p>
+
+ <div class="step"><span class="n">2</span><h3>As minhas premissas</h3></div>
+ <p>O case não traz números absolutos, como volume de leads, taxas de conversão, ticket ou churn. Para mostrar o raciocínio, parto destas premissas:</p>
+ <div class="prem">
+  <div class="card"><span class="num">1</span><div><h4>Triplicar em 3 anos significa crescer cerca de 44% ao ano</h4><p>A raiz cúbica de 3 é 1,44.</p></div></div>
+  <div class="card"><span class="num">2</span><div><h4>A queda de 20% nos MQLs aparece inteira no CAC</h4><p>Estou assumindo que a verba e as taxas de conversão ficaram estáveis nos últimos 60 dias. Com o mesmo gasto e 20% menos clientes, cada cliente custa 25% mais (1 ÷ 0,8 = 1,25).</p></div></div>
+  <div class="card"><span class="num">3</span><div><h4>Estipulei 3 tiers</h4>
+   <div class="scroll" style="margin:8px 0 10px"><table class="stack"><thead><tr><th>Tier</th><th>Quem é</th><th>O que pesa</th></tr></thead><tbody>
+    <tr><td><b>Enterprise</b></td><td>Redes de academias, estúdios e boxes</td><td>Ticket alto, ciclo longo: ABM</td></tr>
+    <tr><td><b>Mid-market</b></td><td>Academias, estúdios e boxes independentes de porte médio</td><td>Onde o case aponta o desafio de retenção</td></tr>
+    <tr><td><b>Pequenos</b></td><td>Personal trainers e estúdios pequenos</td><td>Volume, ciclo curto, venda mais leve</td></tr>
+   </tbody></table></div>
+   <p class="small">Por que essa divisão: o case cita ABM, que só faz sentido com contas grandes, e a retenção no mid-market. O formulário de contato da Tecnofit já pede segmento e faixa de alunos, o que permite separar os tiers.</p></div></div>
+  <div class="card"><span class="num">4</span><div><h4>O churn do mid-market está acima do saudável</h4><p>O case diz que o time de CS lida com desafios de retenção nesse segmento. Não sei o tamanho, então trato como prioridade, sem número.</p></div></div>
+ </div>
+
+ <div class="step"><span class="n">3</span><h3>O modelo que uso: o bowtie</h3></div>
+ <p>O funil tradicional termina na venda. O bowtie, da Winning by Design, continua depois dela: onboarding, impacto e expansão. É a imagem da tese: metade do crescimento acontece do lado direito, no pós-venda.</p>
+ <div class="scroll"><svg class="bow" viewBox="0 0 900 262" role="img" aria-label="Bowtie: aquisição converge na venda e se abre em onboarding, impacto e expansão; a indicação volta para a aquisição">
+  <path d="M20 30 L430 100 L430 120 L20 190 Z" style="fill:#fbfaf7"/><path d="M880 30 L470 100 L470 120 L880 190 Z" style="fill:#fbfaf7"/>
+  <circle cx="450" cy="110" r="20" fill="#ff5a36"/><text x="450" y="152" text-anchor="middle">venda</text>
+  <text x="40" y="115">atenção</text><text x="150" y="115">educação</text><text x="275" y="115">seleção</text>
+  <text x="500" y="115">onboarding</text><text x="640" y="115">impacto</text><text x="770" y="115">expansão</text>
+  <path d="M820 205 Q450 250 80 205" stroke-dasharray="4 5"/><path d="M92 198 L78 206 L94 212"/>
+  <text x="450" y="254" text-anchor="middle">a indicação volta para a aquisição</text>
+ </svg></div>
+</div></section>
+
+<style>#treino-a{background:var(--oli)}
+.hyp{display:grid;gap:12px}
+.hyp .card{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.hyp .cost{font:600 12px "JetBrains Mono";padding:4px 10px;border-radius:99px;background:var(--ink);color:var(--bg);white-space:nowrap}
+@media(max-width:760px){.hyp .card{grid-template-columns:1fr}}
+.tl{display:grid;grid-template-columns:150px repeat(4,minmax(0,1fr));gap:10px;align-items:stretch}
+.tl .h{font:600 13px "JetBrains Mono";align-self:end}
+.tl .lane{font:600 16px "Inter Tight";padding-top:12px}
+.tl .c{border-radius:12px;padding:14px;font-size:14.5px;background:var(--card)}
+.tl .c.a{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){.tl{grid-template-columns:1fr}.tl .h{display:none}.tl .c::before{content:attr(data-w);display:block;font:600 12px "JetBrains Mono";margin-bottom:4px}}
+</style>
+<section class="band" id="treino-a"><div class="in">
+ <span class="mono">TREINO A · BLOCO 1</span>
+ <h2 style="margin-top:10px">Estancar a queda de MQLs em 30 dias.</h2>
+
+ <div class="step"><span class="n">1</span><h3>O que o case pediu</h3></div>
+ <p class="ask">Nos últimos 60 dias, os MQLs de canais digitais caíram 20% e o CAC subiu. O case pede a primeira hipótese técnica e um plano para virar a curva no primeiro mês mantendo o CAC, e quais canais recebem 70% da verba do trimestre e quais podem ser pausados.</p>
+
+ <div class="step"><span class="n">2</span><h3>Princípios deste bloco</h3></div>
+ <div class="prin">
+  <div><b>Agir e investigar ao mesmo tempo</b><span>30 dias é pouco para só diagnosticar e muito para esperar para agir. Por isso, faço um mix dos dois: uma parte do plano protege o pipeline enquanto a outra procura a causa.</span></div>
+  <div><b>Verba nova só depois de achar o furo</b><span>Colocar dinheiro antes de saber onde vaza aumenta o CAC sem resolver a queda.</span></div>
+  <div><b>Melhor canal é o de melhor qualidade</b><span>Ao citar "melhor canal", me refiro ao de maior qualidade: o que mais converte até a venda, com o melhor CAC, e não o que traz mais leads.</span></div>
+ </div>
+
+ <div class="step"><span class="n">3</span><h3>Minha resposta</h3></div>
+ <p class="sub">3.1 As hipóteses para a queda</p>
+ <p>Para entender o que causou a queda dos últimos 60 dias, estas são as hipóteses que eu levantaria, na ordem em que eu as testaria: da mais barata para a mais cara de validar.</p>
+ <div class="hyp">
+  <div class="card"><span class="cost">horas</span><div><h4>Hipótese 1: estamos com um problema na mensuração</h4><p>O lead chegou, mas não foi contado. Pode ser rastreamento quebrado, formulário que não chega ao CRM ou mudança no critério de pontuação.</p></div><div><h4>Como eu validaria</h4><p>Comparar formulários enviados com leads criados no CRM, semana a semana, e checar se a regra de MQL mudou no período.</p></div></div>
+  <div class="card"><span class="cost">horas</span><div><h4>Hipótese 2: estamos com a jornada quebrada</h4><p>O lead tentou e não conseguiu: página fora do ar, botão que não responde, formulário que não envia, link quebrado.</p></div><div><h4>Como eu validaria</h4><p>Navegar cada caminho de conversão, do anúncio ao contato do SDR, no celular e no computador, como um dono de academia faria.</p></div></div>
+  <div class="card"><span class="cost">dias</span><div><h4>Hipótese 3: a queda está concentrada em um canal ou tier</h4><p>A queda está concentrada em um canal digital (busca paga, orgânico, social) ou em um tier.</p></div><div><h4>Como eu validaria</h4><p>Quebrar os MQLs por canal e pela faixa de alunos que o formulário já pede. Exemplo: se o formulário aceita "Sou aluno" ou "Não trabalho com fitness", vale ver quanto do volume vinha dessas respostas.</p></div></div>
+  <div class="card"><span class="cost">semanas</span><div><h4>Hipótese 4: estamos convertendo menos</h4><p>A jornada funciona, mas a oferta ou a mensagem convence menos.</p></div><div><h4>Como eu validaria</h4><p>Se o tráfego ficou estável e a conversão caiu, testar ofertas (demonstração, diagnóstico do negócio) e versões de página.</p></div></div>
+  <div class="card"><span class="cost">mercado</span><div><h4>Hipótese 5: a demanda caiu</h4><p>A procura caiu de fato. É o "novo momento de mercado" que o time de marketing cita no case.</p></div><div><h4>Como eu validaria</h4><p>Ver se buscas pela categoria e tráfego orgânico caíram junto. Se só os canais pagos caíram, é mais provável ser mix ou conversão.</p></div></div>
+ </div>
+
+ <p class="sub">3.2 O plano de 30 dias em duas trilhas</p>
+ <p>O plano roda em duas trilhas ao mesmo tempo. A <b>trilha de ação</b> existe para não perder mais um mês de pipeline enquanto eu e o time investigamos. A <b>trilha de diagnóstico e alinhamento</b> encontra a causa da queda e cria, com vendas, a linguagem comum que vira o SLA do Treino B.</p>
+ <div class="tl">
+  <span></span><span class="h">SEMANA 1</span><span class="h">SEMANA 2</span><span class="h">SEMANA 3</span><span class="h">SEMANA 4</span>
+  <span class="lane">Ação</span>
+  <div class="c a" data-w="Semana 1">Aumentar o investimento no canal que trouxe os leads mais qualificados nos últimos 60 dias, de 20 a 30% por semana</div>
+  <div class="c a" data-w="Semana 2">Lançar um programa de indicação para clientes satisfeitos; corrigir o que o diagnóstico encontrar</div>
+  <div class="c a" data-w="Semana 3">Testar ofertas, páginas e lances no fundo de funil</div>
+  <div class="c a" data-w="Semana 4">Ler os resultados, cortar o que não moveu e fechar a verba do trimestre</div>
+  <span class="lane">Diagnóstico e alinhamento</span>
+  <div class="c" data-w="Semana 1">Testar a jornada de ponta a ponta, checar a mensuração e quebrar a queda por canal e tier</div>
+  <div class="c" data-w="Semana 2">Ouvir com vendas de 15 a 20 calls, ganhas e perdidas, e desenhar critérios provisórios de MQL</div>
+  <div class="c" data-w="Semana 3">Entregar ao head de vendas um relatório do que as calls mostram, com responsabilidades das duas áreas</div>
+  <div class="c" data-w="Semana 4">Levar os critérios para o SLA do Treino B</div>
+ </div>
+ <div class="grid3" style="margin-top:18px">
+  <div class="card"><h4>Por que aumentar aos poucos</h4><p>Um canal satura: dobrar a verba raramente dobra o resultado. Subir de 20 a 30% por semana permite ver o custo de cada lead adicional.</p></div>
+  <div class="card"><h4>Por que indicação já na semana 2</h4><p>É aquisição barata vinda do pós-venda. A recompensa só é paga quando a indicação fecha, e o programa começa pelos clientes satisfeitos, não pelo mid-market em risco.</p></div>
+  <div class="card"><h4>Se a queda estiver nos pequenos</h4><p>Uma campanha de ciclo curto para esse tier, com caminho de venda mais leve, sem passar pelos closers, medida por receita e payback.</p></div>
+ </div>
+
+ <p class="sub">3.3 A verba do trimestre</p>
+ <p>Percentuais ilustrativos. O que eu defendo é a lógica: 70% onde a demanda já existe e onde o resultado aparece em semanas.</p>
+ <div class="bar" style="height:56px"><span style="width:45%;background:var(--ink);color:var(--bg)">Mídia de intenção · 45%</span><span style="width:25%;background:var(--card)">SEO e conteúdo · 25%</span><span style="width:20%;background:var(--acc)">ABM · 20%</span><span style="width:10%;background:#fff">Testes</span></div>
+ <div class="grid2" style="margin-top:16px">
+  <div class="card"><h4>Mídia de intenção (busca e remarketing) e SEO</h4><p>A busca alcança quem já procura um sistema. No SEO, o foco é otimizar as páginas que já ranqueiam e criar conteúdo de decisão. Orgânico não paga clique, mas custa produção, ferramentas e desenvolvimento.</p></div>
+  <div class="card"><h4>ABM para enterprise (20%)</h4><p>Ciclo longo e valor alto: começa agora para gerar pipeline no 2º trimestre. Inclui lista de redes-alvo com sinais de compra, outbound dos SDRs, mídia para decisores, cases de redes, encontros com donos de redes e expansão em redes que já são clientes.</p></div>
+  <div class="card"><h4>O que eu pausaria</h4><p>Mídia de topo de funil sem conversão mensurável. Feiras e patrocínios no 1º trimestre, porque os grandes eventos do setor acontecem no 2º semestre e o planejamento deles começa no 2º trimestre.</p></div>
+ </div>
+
+ <div class="conn"><span class="mono">CONECTA COM</span>
+  <div class="flow">
+   <div class="node here"><b>Bloco 1</b><span>Critérios provisórios de MQL (semana 2)</span></div><span class="arr">→</span>
+   <a class="node" href="#treino-b"><b>Bloco 2</b><span>Viram a base do SLA e do lead scoring</span></a><span class="arr">·</span>
+   <div class="node here"><b>Bloco 1</b><span>Indicação e ABM em redes clientes</span></div><span class="arr">→</span>
+   <a class="node" href="#treino-c"><b>Bloco 3</b><span>O pós-venda gerando aquisição</span></a>
+  </div>
+ </div>
+</div></section>
+
+<style>#treino-b{background:var(--pea)}
+.mx{display:grid;grid-template-columns:52px repeat(4,minmax(0,1fr));gap:6px;max-width:560px;font-size:14px;font-weight:600}
+.mx div{padding:12px 4px;text-align:center;border-radius:8px}
+.mx .h{background:none;padding:6px 2px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.k dl{margin:0}.k dt{font:600 15px "Inter Tight";margin-top:8px}.k dd{margin:0 0 2px;font-size:15px}
+.sp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}
+.sp .card b.l{font:600 34px "Inter Tight";display:block;line-height:1}
+.mxt{max-width:520px;text-align:center}
+.mxt th,.mxt td{text-align:center;padding:12px 6px;font-weight:600;font-size:14px}
+.mxt thead th,.mxt tbody th{background:transparent;border:1px solid #e4e0d8}
+.mxt td.q{background:var(--ink);color:#fff}.mxt td.abm{background:var(--acc)}.mxt td.lv{background:#ece8e1}.mxt td.out{color:#a19d95;font-weight:500}
+.mxt td{font-weight:500}
+.spt td:nth-child(2){background:#eef0dc}.spt td:nth-child(3){background:#f6ebe3}
+</style>
+<section class="band" id="treino-b"><div class="in">
+ <span class="mono">TREINO B · BLOCO 2</span>
+ <h2 style="margin-top:10px">Alinhar marketing e vendas.</h2>
+
+ <div class="step"><span class="n">1</span><h3>O que o case pediu</h3></div>
+ <p class="ask">Vendas diz que a qualidade dos leads caiu; marketing diz que a abordagem comercial precisa mudar. O case pede como reestruturar a definição de MQL e SQL e os critérios de qualificação com SDRs e closers, e quais são os 5 KPIs semanais inegociáveis para dar previsibilidade ao pipeline.</p>
+
+ <div class="step"><span class="n">2</span><h3>Princípios deste bloco</h3></div>
+ <div class="prin">
+  <div><b>Qualificação precisa ser processo, e não barreira</b><span>O ideal é o lead chegar com dor, momento, orçamento e decisor. Na prática, sobretudo em enterprise e mid-market, isso se completa ao longo das conversas. O MQL é sinal suficiente para começar a conversar.</span></div>
+  <div><b>As duas áreas usam as mesmas palavras</b><span>Cada etapa do funil tem uma definição e um dono, escritas e aceitas pelos dois lados.</span></div>
+  <div><b>Divergência se resolve com dado</b><span>Reclamação vira motivo de recusa registrado. Opinião vira número.</span></div>
+ </div>
+
+ <div class="step"><span class="n">3</span><h3>Minha resposta</h3></div>
+ <p class="sub">3.1 Os critérios de qualificação precisam medir <mark>fit</mark> e <mark>intenção</mark></p>
+ <div class="grid2">
+  <div class="card"><h4>Fit: o lead tem o perfil?</h4><ul><li><b>Da empresa:</b> segmento (academia, estúdio, box, personal), porte pela faixa de alunos ou unidades, situação atual (concorrente, planilha, nenhum sistema, unidade nova).</li><li><b>Da pessoa:</b> dono, sócio ou gestor.</li></ul></div>
+  <div class="card"><h4>Intenção: o lead está procurando agora?</h4><ul><li><b>Alta:</b> pediu demonstração ou contato comercial.</li><li><b>Média-alta:</b> visitou preços ou comparativos.</li><li><b>Média:</b> baixou material de fundo de funil ou assistiu a um webinar.</li><li><b>Baixa:</b> consumiu só conteúdo de topo de funil.</li></ul></div>
+ </div>
+
+ <p class="sub">3.2 Matriz de lead scoring</p>
+ <p>Cada lead recebe duas notas: uma letra para o fit da conta e um número para o engajamento do contato. O cruzamento diz o que fazer com ele.</p>
+ <div class="grid2">
+  <div class="scroll"><table class="stack"><thead><tr><th style="width:70px">Letra</th><th>Fit da conta</th></tr></thead><tbody>
+   <tr><td><b>A</b></td><td>Perfil ideal: segmento atendido, porte compatível, decisor identificado</td></tr>
+   <tr><td><b>B</b></td><td>Bom perfil, com uma lacuna (porte no limite ou decisor não confirmado)</td></tr>
+   <tr><td><b>C</b></td><td>Possível, mas fora do foco atual (porte muito pequeno, por exemplo)</td></tr>
+   <tr><td><b>D</b></td><td>Fora do perfil (aluno, outro setor)</td></tr>
+  </tbody></table></div>
+  <div class="scroll"><table class="stack"><thead><tr><th style="width:70px">Número</th><th>Engajamento do contato</th></tr></thead><tbody>
+   <tr><td><b>1</b></td><td>Intenção alta: pediu demonstração</td></tr>
+   <tr><td><b>2</b></td><td>Intenção média-alta: visitou a página de preços</td></tr>
+   <tr><td><b>3</b></td><td>Intenção média: baixou material de fundo de funil</td></tr>
+   <tr><td><b>4</b></td><td>Intenção baixa: só conteúdo de topo de funil</td></tr>
+  </tbody></table></div>
+ </div>
+ <div class="grid2" style="margin-top:18px;align-items:start">
+  <div>
+   <div class="scroll"><table class="mxt" aria-label="Matriz de lead scoring"><thead><tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody>
+    <tr><th>A</th><td class="q">MQL</td><td class="q">MQL</td><td class="q">MQL</td><td class="abm">ABM</td></tr>
+    <tr><th>B</th><td class="q">MQL</td><td class="q">MQL</td><td>nutrir</td><td>nutrir</td></tr>
+    <tr><th>C</th><td class="lv">leve</td><td>nutrir</td><td>nutrir</td><td>nutrir</td></tr>
+    <tr><th>D</th><td class="lv">leve</td><td>nutrir</td><td class="out">fora</td><td class="out">fora</td></tr>
+   </tbody></table></div>
+   <p class="small" style="margin-top:10px"><b>Leve</b> = venda sem closer. <b>Nutrir</b> = régua de e-mail e WhatsApp até mostrar intenção. Distribuição ilustrativa; os pesos saem da escuta de calls do Treino A.</p>
+  </div>
+  <div class="scroll"><table class="stack"><thead><tr><th>Exemplo de lead</th><th>Nota</th><th>O que acontece</th></tr></thead><tbody>
+   <tr><td>Dona de academia independente, 351 a 500 alunos, pediu demonstração</td><td><b>A1</b></td><td>MQL prioritário: SDR liga em até 1 hora útil</td></tr>
+   <tr><td>Gerente de uma rede de 8 unidades que só lê o blog</td><td><b>A4</b></td><td>Fluxo de ABM, com conteúdo para redes</td></tr>
+   <tr><td>Estúdio de pilates, 51 a 150 alunos, baixou guia de precificação</td><td><b>B3</b></td><td>Nutrição até mostrar intenção</td></tr>
+   <tr><td>Personal em inauguração que pediu demonstração</td><td><b>C1</b></td><td>Caminho leve, com teste grátis guiado</td></tr>
+  </tbody></table></div>
+ </div>
+
+ <p class="sub">3.3 Definir um sistema padrão de qualificação. Sugestão: SPICED</p>
+ <p>Na conversa do SDR, todo mundo pergunta as mesmas coisas, na mesma ordem. Sugiro o SPICED, da Winning by Design, adaptado ao mercado fitness. Para virar SQL, o lead cumpre pelo menos 3 dos 5 elementos, sendo a dor obrigatória (ilustrativo).</p>
+ <div class="scroll"><table class="stack spt"><thead><tr><th style="width:150px">Elemento</th><th>Qualificação alta</th><th>Qualificação baixa</th></tr></thead><tbody>
+  <tr><td><b>S</b> · Situação</td><td>Academia com 400 alunos, usa um concorrente há 3 anos</td><td>"Estou pensando em abrir um estúdio um dia"</td></tr>
+  <tr><td><b>P</b> · Dor</td><td>Inadimplência alta e cobrança feita à mão na recepção</td><td>"Só queria conhecer, está tudo funcionando"</td></tr>
+  <tr><td><b>I</b> · Impacto</td><td>Calcula que perde cerca de R$ 6 mil por mês em mensalidades atrasadas</td><td>Não sabe dizer o que a dor custa</td></tr>
+  <tr><td><b>C</b> · Evento crítico</td><td>Contrato atual vence em março e quer o novo sistema antes</td><td>Sem prazo: "talvez no ano que vem"</td></tr>
+  <tr><td><b>E</b> · Decisão</td><td>A própria dona decide, com o sócio na demonstração</td><td>Quem fala é o recepcionista, sem acesso ao dono</td></tr>
+ </tbody></table></div>
+ <p class="small" style="margin-top:8px">O lead da coluna da esquerda cumpre os 5 e vira SQL. O da direita volta para a nutrição, com o motivo registrado.</p>
+
+ <p class="sub">3.4 O de/para entre funil e bowtie</p>
+ <p>Não conheço o funil interno da Tecnofit, então mostro a lógica: o que cada etapa significa e o que precisa acontecer para avançar.</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Funil tradicional</th><th>Bowtie</th><th>Para avançar</th></tr></thead><tbody>
+  <tr><td>Lead → MQL</td><td>Atenção → Educação</td><td>Fit mínimo + sinal de intenção</td></tr>
+  <tr><td>SAL → SQL</td><td>Seleção</td><td>SDR aceita e confirma 3 de 5 do SPICED</td></tr>
+  <tr><td>Oportunidade → Ganho</td><td>Compromisso</td><td>Demonstração, proposta e decisão</td></tr>
+  <tr><td><b>O funil termina aqui</b></td><td><b>Onboarding → Impacto → Expansão</b></td><td><b>Ativação, adoção e upgrade</b></td></tr>
+ </tbody></table></div>
+
+ <p class="sub">3.5 Como a definição é fechada</p>
+ <div class="grid2">
+  <div class="card"><h4>Quem participa</h4><ol><li>Marketing lidera o projeto; o head de vendas decide junto; RevOps implementa; CS é consultado.</li><li>O ponto de partida é o diagnóstico do Treino A e o que funcionava antes da queda.</li><li>As lideranças definem. Os times recebem treinamento depois.</li><li>RevOps configura no CRM (a vaga cita Salesforce): campos obrigatórios, pontuação, motivos de recusa, roteamento e painel.</li><li>Tudo vira um playbook, testado num piloto de 30 dias e revisado todo mês.</li></ol></div>
+  <div class="card"><h4>Ideias para eliminar atritos</h4><ul><li><b>Meta compartilhada:</b> marketing medido por pipeline e SQLs vindos de canais de marketing; vendas pela conversão dos leads que aceitou; as duas pela receita nova.</li><li><b>CRM preenchido</b>, com enriquecimento automático de dados.</li><li><b>Motivo de recusa obrigatório</b>, e reclamação de "lead ruim" só com o link do registro.</li><li><b>Lead chega com contexto:</b> páginas, conteúdos e campanhas que ele tocou.</li><li><b>Reunião de revenue semanal</b> entre marketing, vendas e RevOps.</li></ul></div>
+ </div>
+
+ <p class="sub">3.6 Os SLAs</p>
+ <p>SLA é qualquer compromisso mensurável entre as áreas, não só de tempo. Valores de partida:</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Quem entrega</th><th>Compromisso de tempo</th><th>Compromisso de qualidade</th></tr></thead><tbody>
+  <tr><td>Marketing → vendas</td><td>Lead roteado em tempo real</td><td>Meta semanal de MQLs por tier; pelo menos 70% no ICP; contexto completo</td></tr>
+  <tr><td>Vendas → marketing</td><td>1º contato em até 1 hora útil (intenção alta) ou 24 horas (demais); aceite ou recusa em até 3 dias</td><td>6 tentativas em 10 dias; motivo de recusa sempre registrado</td></tr>
+  <tr><td>RevOps</td><td>Painel atualizado toda semana</td><td>Dados íntegros e roteamento funcionando</td></tr>
+ </tbody></table></div>
+
+ <p class="sub">3.7 Os 5 KPIs semanais inegociáveis</p>
+ <div class="grid3">
+  <div class="card"><h4>1 · Demanda real × projetada</h4><p>Em MQLs, SQLs e pipeline em reais. É a previsibilidade que o case pede.</p></div>
+  <div class="card"><h4>2 · Percentual de qualificação</h4><p>Quanto dos MQLs da semana cai em A e B na matriz.</p></div>
+  <div class="card"><h4>3 · Conversão de MQL para SQL</h4><p>Com os motivos de recusa: o termômetro do atrito.</p></div>
+  <div class="card"><h4>4 · SLA de 1º contato</h4><p>Nas faixas prioritárias: A1 a A3, B1 e B2.</p></div>
+  <div class="card"><h4>5 · Receita e CAC por canal</h4><p>Lidos no acumulado do mês, porque o fechamento é lento.</p></div>
+ </div>
+
+ <div class="conn"><span class="mono">CONECTA COM</span>
+  <div class="flow">
+   <a class="node" href="#treino-a"><b>Bloco 1</b><span>Escuta de calls e critérios provisórios</span></a><span class="arr">→</span>
+   <div class="node here"><b>Bloco 2</b><span>Scoring, SPICED e SLA</span></div><span class="arr">→</span>
+   <a class="node" href="#treino-c"><b>Bloco 3</b><span>Lead recusado entra na nutrição, a primeira peça de lifecycle</span></a>
+  </div>
+ </div>
+</div></section>
+
+<style>
+#treino-c{background:var(--dk);color:#f4f2ee}
+#treino-c .card{background:var(--dk2);color:#f4f2ee}
+#treino-c table{background:var(--dk2)}#treino-c th{background:#2c2f36}#treino-c th,#treino-c td{border-color:#353841}
+#treino-c .small{color:#a9a7a2}
+#treino-c .ask{background:rgba(255,255,255,.06)}
+.chan{display:grid;gap:14px}
+.chan .card{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr);gap:20px}
+.chan .tag{font:600 18px "Inter Tight"}
+.chan .lab{font:600 12px "JetBrains Mono";color:#a9a7a2;display:block;margin-bottom:4px}
+@media(max-width:820px){.chan .card{grid-template-columns:1fr}}
+.say{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.say .card q{font:500 17px/1.35 "Inter Tight";display:block;margin:6px 0 0;quotes:"“" "”"}
+.players{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}
+.pl{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:10px;border-radius:18px;padding:22px;background:var(--dk2);transition:transform .25s,background .25s;min-height:180px;box-sizing:border-box}
+.pl:hover,.pl:focus-visible{transform:translateY(-4px);background:#2c2f36;outline:2px solid var(--yel)}
+.pl .ini{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:600 18px "Inter Tight";color:var(--ink)}
+.pl b{font:600 19px "Inter Tight"}
+.pl span{font-size:14.5px;color:#cfccc5}
+.pl em{font-style:normal;font:600 12px "JetBrains Mono";color:var(--yel);margin-top:auto}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(10,10,12,.72);display:none;align-items:center;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.box{background:#fbfaf7;color:var(--ink);border-radius:22px;max-width:760px;width:100%;max-height:88vh;overflow:auto;padding:28px;animation:zoom .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes zoom{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+.box h3{margin:0 0 6px;font-size:30px}
+.box .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:16px}
+.box .row div{background:#f0ede7;border-radius:12px;padding:14px}
+.box .x{float:right;all:unset;cursor:pointer;font:600 14px Inter;padding:10px 14px;border-radius:99px;background:var(--ink);color:#fff;float:right}
+.dun{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.dun .card .lab{font:600 12px "JetBrains Mono";color:var(--yel);display:block;margin-bottom:6px}
+.mock{background:#1d1f1d;border-radius:18px;padding:clamp(22px,4vw,44px);color:#fff;border:1px solid #3a3c3a}
+.mock .pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #4b4d4a;border-radius:99px;padding:6px 14px;font-size:13.5px;color:var(--yel)}
+.mock .pill i{width:8px;height:8px;border-radius:50%;background:var(--yel)}
+.mock h4{font:600 clamp(28px,4.4vw,52px)/1.05 "Inter Tight";margin:18px 0 14px;letter-spacing:-.02em}
+.mock h4 em{font-style:normal;color:var(--yel)}
+.mock p{color:#cfd0cc;font-size:17px}
+.mock .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.mock .btns span{padding:12px 18px;border-radius:10px;font-weight:600;font-size:15px}
+.wire{display:grid;gap:10px}
+.wr{display:grid;grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr);align-items:center;gap:0}
+.wb{border:2px solid #f4f2ee;border-radius:10px;padding:14px;min-height:70px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#1d1f1d}
+.wb i{display:block;height:9px;border-radius:5px;background:#55575c}
+.wb i.y{background:var(--yel)}
+.wb .bx{width:44px;height:30px;border-radius:6px;border:1.5px solid #55575c}
+.wl{height:0;border-top:2px dashed var(--yel);position:relative}
+.wl::after{content:"";position:absolute;right:-4px;top:-6px;width:10px;height:10px;border-radius:50%;background:var(--yel)}
+.wt{padding-left:16px}
+.wt b{font:600 16px "Inter Tight";display:block}
+.wt span{font-size:14.5px;color:#cfccc5}
+@media(max-width:760px){.wr{grid-template-columns:1fr}.wl{display:none}.wt{padding:8px 0 6px}}
+.force{display:grid;gap:12px}
+.force .card{display:grid;grid-template-columns:200px 150px minmax(0,1fr);gap:18px;align-items:start}
+.meter{display:flex;gap:4px;margin-top:6px}.meter i{width:26px;height:10px;border-radius:3px;background:#3a3c42}.meter i.f{background:var(--yel)}
+@media(max-width:820px){.force .card{grid-template-columns:1fr}}
+.exp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;counter-reset:e}
+.exp .card{position:relative}
+.exp .card b{font:600 12px "JetBrains Mono";color:var(--yel);display:block;margin-bottom:6px}
+
+.map{position:relative;aspect-ratio:16/10;min-height:460px;border:1px solid #3a3c42;border-radius:18px;margin-top:8px;background:linear-gradient(#3a3c42,#3a3c42) 50% 0/1px 100% no-repeat,linear-gradient(#3a3c42,#3a3c42) 0 50%/100% 1px no-repeat,#1c1d22;overflow:hidden}
+.map .gap{position:absolute;left:30%;right:2%;top:3%;height:34%;border:1.5px dashed var(--yel);border-radius:14px;background:repeating-linear-gradient(135deg,rgba(243,233,122,.08) 0 8px,transparent 8px 16px);padding:12px 16px;display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.map .gap b{font:600 16px "Inter Tight";color:var(--yel)}.map .gap span{font-size:13.5px;color:#d9d6cf;max-width:280px}
+.map .crowd{position:absolute;left:6%;right:6%;top:58%;bottom:10%;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid #3a3c42}
+.map .crowd span{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);font:600 11px "JetBrains Mono";color:#8d8b86;white-space:nowrap}
+.map .mv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tip-arr{position:absolute;left:52%;top:31%;transform:translate(-50%,-100%);width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:11px solid var(--yel)}
+.map .ax{position:absolute;font:600 11px "JetBrains Mono";color:#8d8b86}
+.ax.y1{left:12px;top:10px}.ax.y2{left:12px;bottom:10px}.ax.x1{right:12px;top:calc(50% + 6px)}.ax.x2{right:12px;top:calc(50% - 20px)}
+.ax.x1{left:12px;right:auto}
+.dot{position:absolute;transform:translate(-50%,-50%);all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:99px;background:#2c2f36;border:1px solid #4a4d55;font:600 14px "Inter Tight";color:#f4f2ee;white-space:nowrap;transition:transform .2s,background .2s}
+.dot{position:absolute;transform:translate(-50%,-50%);left:var(--x);top:var(--y)}
+@media(max-width:700px){.dot{left:var(--mx);top:var(--my)}}
+.dot i{width:22px;height:22px;border-radius:50%;flex:none}
+.dot small{display:block;font:400 11px Inter;color:#b6b3ad}
+.dot:hover,.dot:focus-visible{background:#3a3d45;outline:2px solid var(--yel);transform:translate(-50%,-50%) scale(1.06)}
+.dot.now{border-style:dashed;opacity:.85}
+.dot.goal{background:var(--yel);color:var(--ink);border-color:var(--yel)}.dot.goal small{color:#4b4a3a}
+@media(max-width:700px){.map{aspect-ratio:auto;min-height:620px}.dot{font-size:12.5px}.dot small{display:none}.map .gap span{display:none}}
+.prop{border-radius:20px;padding:clamp(22px,3vw,34px);background:var(--yel);color:var(--ink)}
+.prop p{font:600 clamp(22px,2.8vw,32px)/1.25 "Inter Tight";max-width:30ch;margin:10px 0 0;letter-spacing:-.01em}
+.prop em{font-style:normal;background:var(--ink);color:var(--yel);padding:0 .25em;border-radius:6px}
+.ecow{position:relative;max-width:420px;justify-self:center;width:100%}
+.eco{display:block;width:100%;height:auto}
+.ecow span{position:absolute;transform:translate(-50%,-50%);text-align:center;font-size:11.5px;line-height:1.25;color:#cfccc5;width:86px}
+.ecow span b{display:block;font:600 13.5px "Inter Tight";color:#fff}
+.ecow .e1{left:50%;top:20%}.ecow .e2{left:19%;top:78.6%}.ecow .e3{left:81%;top:78.6%}
+.ecow .e0{left:50%;top:53.3%;font:600 13px "Inter Tight";color:var(--ink);width:auto}
+.lp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:start}
+.frame{background:#1d1f1d;border:1.5px solid #4a4d55;border-radius:14px;overflow:hidden;position:sticky;top:72px}
+.frame .bar{display:flex;gap:6px;align-items:center;padding:9px 12px;background:#2c2f36}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:#55575c}
+.frame .bar span{font:400 11px "JetBrains Mono";color:#8d8b86;margin-left:8px}
+.blk{position:relative;padding:14px 14px 14px 46px;border-top:1px solid #35373c;display:flex;flex-direction:column;gap:6px}
+.blk .nb{position:absolute;left:12px;top:12px}
+.nb{width:24px;height:24px;border-radius:50%;background:var(--yel);color:var(--ink);font:600 12px "JetBrains Mono";display:grid;place-items:center;flex:none}
+.blk .t{display:block;height:7px;border-radius:4px;background:#55575c}
+.blk .t.big{height:14px;background:#d9d6cf}.blk .t.yel{background:var(--yel)}
+.w5{width:50%}.w6{width:60%}.w7{width:70%}.w8{width:80%}.w9{width:90%}
+.blk .btn{display:block;width:90px;height:20px;border-radius:5px;background:var(--yel)}
+.blk .row{display:flex;gap:6px}.blk .row.c{align-items:flex-end;justify-content:center;gap:10px}
+.blk .tile{flex:1;height:26px;border-radius:6px;border:1.5px solid #55575c}
+.blk .tile.tall{height:44px}.blk .tile.num{height:34px;border-color:var(--yel)}
+.blk .dev{display:block;border:1.5px solid #d9d6cf;border-radius:4px}
+.dev.lap{width:76px;height:46px}.dev.tab{width:40px;height:52px}.dev.ph{width:22px;height:40px;border-radius:5px}
+.legend{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.legend li{display:flex;gap:14px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid #35373c;margin:0}
+.legend li:last-child{border-bottom:0}
+.legend .nb{color:var(--ink);font-size:12px}
+.legend b{display:block;font:600 16px "Inter Tight"}.legend span{font-size:14.5px;color:#cfccc5}
+@media(max-width:760px){.lp{grid-template-columns:1fr}.frame{position:static}}
+</style>
+<section class="band" id="treino-c"><div class="in">
+ <span class="mono">TREINO C · BLOCO 3</span>
+ <h2 style="margin-top:10px">Posicionamento, churn e expansão.</h2>
+
+ <div class="step"><span class="n">1</span><h3>O que o case pediu</h3></div>
+ <p class="ask">Como posicionar a Tecnofit para diferenciá-la de concorrentes locais e nacionais, tornando o produto indispensável (ecossistema, e não só software). E qual o papel prático do marketing, com lifecycle e CRM, para apoiar o CS na redução de cancelamentos e na geração de receita dentro da base.</p>
+
+ <div class="step"><span class="n">2</span><h3>Princípios deste bloco</h3></div>
+ <div class="prin">
+  <div><b>Posicionar a partir do que já existe</b><span>Antes de propor, olhar como a Tecnofit se comunica hoje, o que o mercado diz dela e o que os concorrentes fazem.</span></div>
+  <div><b>Categoria na língua do comprador</b><span>Dono de academia procura "sistema para academia". A diferença vem da promessa, não de um nome novo de categoria.</span></div>
+  <div><b>O CS cuida da relação; o marketing, da escala</b><span>O marketing cuida da comunicação da jornada pós-venda em escala e leva a voz do cliente para Produto.</span></div>
+ </div>
+
+ <div class="step"><span class="n">3</span><h3>Minha resposta</h3></div>
+
+ <p class="sub">3.1 Diagnóstico por canal</p>
+ <p>Comecei olhando os canais em que a Tecnofit conversa com o mercado hoje.</p>
+ <div class="chan">
+  <div class="card"><span class="tag">Site</span><div><span class="lab">HOJE</span><p>A manchete fala de controle ("Tenha o controle completo do seu negócio fitness"), seguida de seis blocos de funcionalidades. Os cases aparecem só no meio da página e a navegação não ajuda a entender o produto.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Ajustar o posicionamento para crescimento e tornar o site gostoso de navegar: uma demonstração interativa do produto, entrada por tipo de negócio e cases fáceis de achar.</p></div></div>
+  <div class="card"><span class="tag">Anúncios</span><div><span class="lab">HOJE</span><p>Pouquíssimos anúncios ativos na Biblioteca de Anúncios da Meta (dois, na minha consulta). Eles batem numa dor só, a evasão de alunos depois do pico de matrículas de janeiro, e um deles ainda tinha prazo de oferta vencido no ar.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Ampliar: criativos para mais dores (inadimplência, operação manual, expansão de unidades), por tier e com cases em vídeo.</p></div></div>
+  <div class="card"><span class="tag">Instagram</span><div><span class="lab">HOJE</span><p>Vitrine de funcionalidades, em tom institucional. O quadro "Quem faz", com clientes reais, é o formato com mais potencial.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Dar protagonismo a clientes e creators do setor contando como cresceram.</p></div></div>
+  <div class="card"><span class="tag">YouTube e podcast</span><div><span class="lab">HOJE</span><p>Cerca de 6,8 mil inscritos e mais de 400 vídeos, com a série "Tecnofit na Prática" e o podcast Giro Fit, apresentado pelo CEO, sobre histórias de crescimento. O caminho é bom; a execução ainda pode prender mais.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Criar uma escola de gestão em vídeo: um curso curto, de uns 5 episódios, que depois vira material de nutrição e de onboarding.</p></div></div>
+  <div class="card"><span class="tag">Blog e materiais</span><div><span class="lab">HOJE</span><p>Os materiais gratuitos são quase todos e-books. O blog mistura temas para o gestor com temas de aluno, como nomes de aparelhos e frases de treino, que trazem tráfego mas não trazem compradores.</p></div><div><span class="lab">O QUE EU FARIA</span><p>Trocar parte dos e-books por formatos que as pessoas consomem hoje (vídeo, ferramentas, calculadoras) e priorizar temas de quem decide a compra.</p></div></div>
+ </div>
+
+ <p class="sub">3.2 Consistência de marca: como a Tecnofit se descreve</p>
+ <p>Cada canal descreve a empresa de um jeito, e até o número de clientes muda.</p>
+ <div class="say">
+  <div class="card"><span class="small">Site, título da página</span><q>Sistema de Gestão para Academia, Cross e Estúdios</q></div>
+  <div class="card"><span class="small">Site, manchete</span><q>Tenha o controle completo do seu negócio fitness</q></div>
+  <div class="card"><span class="small">Instagram</span><q>Plataforma de Gestão Fitness</q></div>
+  <div class="card"><span class="small">YouTube</span><q>Sistema de gestão e aplicativos para academias</q></div>
+  <div class="card"><span class="small">Texto do case</span><q>Ecossistema líder em tecnologia e gestão</q></div>
+  <div class="card"><span class="small">Número de clientes</span><q>16.500 no site, 17 mil no anúncio, 15 mil no case</q></div>
+ </div>
+ <p style="margin-top:12px">O primeiro passo do posicionamento é escolher uma descrição e um número, e usar os mesmos em todos os canais.</p>
+
+ <p class="sub">3.3 Matriz competitiva</p>
+ <p>Dois eixos: para quem cada player vende e o que ele promete. Clique em um player para abrir a análise.</p>
+ <div class="map" id="map">
+  <div class="gap"><b>Espaço vazio</b><span>Crescimento como promessa, para independentes e redes, no Brasil</span></div>
+  <div class="crowd"><span>Concentração: todos prometem gestão</span></div>
+  <svg class="mv" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="52" y1="69" x2="52" y2="31" stroke="#f3e97a" stroke-width="2" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/></svg>
+  <span class="tip-arr" aria-hidden="true"></span><span class="ax y1">promete crescimento do negócio ↑</span><span class="ax y2">↓ promete gestão da operação</span>
+  <span class="ax x1">← estúdios e pequenos</span><span class="ax x2">grandes redes →</span>
+  <div id="dots"></div>
+ </div>
+ <div class="grid3" style="margin-top:16px">
+  <div class="card"><h4>Onde estão os players</h4><p>Next e Evo, ambos da ABC Fitness, dividem o mercado por porte e prometem gestão. A Pacto fica no meio, com foco em vendas.</p></div>
+  <div class="card"><h4>Onde está o gap</h4><p>Quem promete crescimento (Mindbody, Glofox) é estrangeiro e focado em estúdios. No Brasil, ninguém ocupa essa promessa para todos os portes.</p></div>
+  <div class="card" style="background:var(--yel);color:var(--ink)"><h4>Onde a Tecnofit entra</h4><p>Hoje ela está no meio da concentração, falando de controle e funcionalidades. Já atende todos os portes e tem cases de crescimento: é a mais preparada para subir para o espaço vazio.</p></div>
+ </div>
+
+ <p class="sub">3.4 A proposta de posicionamento</p>
+ <div class="prop">
+  <span class="mono">A PROPOSTA</span>
+  <p>A Tecnofit é o sistema de gestão fitness que faz o negócio crescer, porque conecta <em>quem gere</em>, <em>quem ensina</em> e <em>quem treina</em> na mesma plataforma.</p>
+ </div>
+ <div class="grid2" style="margin-top:18px;align-items:center">
+  <div>
+   <h4 style="font-size:19px;margin-bottom:10px">É o ecossistema que o case pede, sem usar a palavra</h4>
+   <ul>
+    <li><b>O comprador não busca esse termo.</b> Dono de academia procura "sistema para academia".</li>
+    <li><b>É vago.</b> "Ecossistema" não diz o que o produto entrega.</li>
+    <li><b>Todo mundo usa.</b> Não diferencia ninguém.</li>
+   </ul>
+   <p>Em vez de nomear, a comunicação mostra o ecossistema funcionando: as três pontas conectadas.</p>
+  </div>
+  <div class="ecow"><span class="e1"><b>Quem gere</b>vendas, cobrança, relatórios</span><span class="e2"><b>Quem ensina</b>treinos e agenda</span><span class="e3"><b>Quem treina</b>app, check-in, evolução</span><span class="e0">Tecnofit</span>
+  <svg class="eco" viewBox="0 0 420 300" role="img" aria-label="Gestor, professor e aluno conectados pela plataforma">
+   <g fill="none" stroke="#f4f2ee" stroke-width="1.5" stroke-dasharray="4 5"><line x1="210" y1="60" x2="80" y2="236"/><line x1="210" y1="60" x2="340" y2="236"/><line x1="80" y1="236" x2="340" y2="236"/></g>
+   <circle cx="210" cy="160" r="34" fill="#f3e97a"/>
+   <g fill="#23252b" stroke="#f4f2ee" stroke-width="1.5"><circle cx="210" cy="60" r="50"/><circle cx="80" cy="236" r="50"/><circle cx="340" cy="236" r="50"/></g>
+  </svg></div>
+ </div>
+ <p class="small" style="margin:18px 0 10px">Como cheguei a essa proposta, pelo método da April Dunford:</p>
+ <div class="dun">
+  <div class="card"><span class="lab">ALTERNATIVAS</span><p>ABC Next e Evo, Pacto, sistemas locais e o status quo: planilha, WhatsApp e caderno.</p></div>
+  <div class="card"><span class="lab">ATRIBUTOS ÚNICOS</span><p>Solução para cada formato; gestor, professor e aluno conectados; pagamentos integrados. A validar com os melhores clientes.</p></div>
+  <div class="card"><span class="lab">VALOR</span><p>Crescer: mais alunos que ficam, mais receita, novas unidades, menos operação manual.</p></div>
+  <div class="card"><span class="lab">PROVAS</span><p>SuperForce de 5 para 15 unidades; Mobilize de 6 para 70 alunos; 48 PRO com +51,4% de faturamento.</p></div>
+  <div class="card"><span class="lab">MELHOR CLIENTE (HIPÓTESE)</span><p>Negócios fitness em crescimento: independentes de médio porte e redes abrindo unidades.</p></div>
+  <div class="card"><span class="lab">CATEGORIA</span><p>"Sistema de gestão fitness": a língua do comprador.</p></div>
+ </div>
+
+ <p class="sub">3.5 A mensagem por tier</p>
+ <div class="grid3">
+  <div class="card"><h4>Enterprise</h4><p>Expanda unidades com o mesmo padrão e controle.</p><p class="small">Prova: SuperForce, de 5 para 15 unidades</p></div>
+  <div class="card"><h4>Mid-market</h4><p>Cresça e retenha alunos sem aumentar a equipe na mesma proporção.</p><p class="small">Prova: 48 PRO, +51,4% de faturamento</p></div>
+  <div class="card"><h4>Pequenos e personal</h4><p>Profissionalize o negócio e conquiste os primeiros alunos.</p><p class="small">Prova: Mobilize, de 6 para 70 alunos</p></div>
+ </div>
+
+ <p class="sub">3.6 Na prática: um exemplo de landing page</p>
+ <p>Para mostrar como o posicionamento e a mensagem por tier viram comunicação, simulei uma nova página inicial. Primeiro, a primeira dobra, o que aparece antes de rolar a página:</p>
+ <div class="mock">
+  <span class="pill"><i></i>Sistema de gestão fitness · academias, estúdios e personal</span>
+  <h4>Tecnologia para cuidar do seu negócio e de <em>quem treina nele</em>.</h4>
+  <p>Venda mais planos, mantenha seus alunos por perto e receba em dia. Gestão, cobrança, treinos e app do aluno numa só plataforma.</p>
+  <div class="btns"><span style="background:var(--yel);color:#1d1f1d">Quero ver como é por dentro</span><span style="border:1px solid #5a5c59">Testar grátis</span><span style="color:#cfd0cc">★ App do aluno · nota 4,9</span></div>
+ </div>
+ <p class="small" style="margin-top:8px">Conceito ilustrativo, não a página atual da Tecnofit. O subtítulo conta as três alavancas da tese: vender (aquisição), manter (retenção) e receber em dia (caixa).</p>
+ <p style="margin-top:22px">E o esqueleto da página inteira, de cima para baixo:</p>
+ <div class="lp">
+  <div class="frame"><div class="bar"><i></i><i></i><i></i><span>tecnofit.com.br</span></div><div class="blk"><span class="nb">1</span><i class="t w6 yel"></i><i class="t w9 big"></i><i class="t w7"></i><i class="btn"></i></div><div class="blk"><span class="nb">2</span><div class="row"><i class="tile"></i><i class="tile"></i><i class="tile"></i><i class="tile"></i></div></div><div class="blk"><span class="nb">3</span><div class="row"><i class="tile tall"></i><i class="tile tall"></i><i class="tile tall"></i></div></div><div class="blk"><span class="nb">4</span><div class="row c"><i class="dev lap"></i><i class="dev tab"></i><i class="dev ph"></i></div></div><div class="blk"><span class="nb">5</span><div class="row"><i class="tile num"></i><i class="tile num"></i><i class="tile num"></i></div></div><div class="blk"><span class="nb">6</span><i class="t w8"></i><i class="t w6"></i></div><div class="blk"><span class="nb">7</span><div class="row"><i class="tile tall"></i><i class="tile tall"></i><i class="tile tall"></i></div></div><div class="blk"><span class="nb">8</span><i class="t w9"></i><i class="t w9"></i><i class="t w5"></i><i class="btn"></i></div></div>
+  <ol class="legend"><li><span class="nb">1</span><div><b>Primeira dobra</b><span>Promessa de crescimento, prova (app 4,9 e o número oficial de clientes) e a demonstração interativa</span></div></li><li><span class="nb">2</span><div><b>Qual é o seu negócio?</b><span>Rede, academia, estúdio ou box, personal: cada porta leva à mensagem e ao case do seu tier</span></div></li><li><span class="nb">3</span><div><b>O que resolvemos</b><span>Três cenas: o aluno sumindo, a cobrança na recepção, o dono preso no WhatsApp</span></div></li><li><span class="nb">4</span><div><b>O ecossistema em uma imagem</b><span>As telas de quem gere, de quem ensina e de quem treina, conectadas</span></div></li><li><span class="nb">5</span><div><b>Cases com número</b><span>Um por tier: SuperForce, 48 PRO e Mobilize</span></div></li><li><span class="nb">6</span><div><b>Trocar de sistema sem dor</b><span>Implantação, treinamento e suporte humano: a principal objeção de quem já usa outro sistema</span></div></li><li><span class="nb">7</span><div><b>Academia Tecnofit</b><span>Escola de gestão em trilhas (abrir, crescer, expandir), pensada para os tiers menores</span></div></li><li><span class="nb">8</span><div><b>Perguntas e chamada final</b><span>As dúvidas de quem está decidindo e o mesmo botão da primeira dobra</span></div></li></ol>
+ </div>
+
+ <p class="sub">3.7 Churn: onde o marketing tem força</p>
+ <p>Sem dados internos, trabalho com três causas possíveis de cancelamento. Um dado público da própria Tecnofit muda o peso de uma delas: segundo o blog da empresa, <b>um terço dos clientes que a Tecnofit perde sai porque a academia fechou</b>, muitas vezes por dificuldade de gestão do dono.</p>
+ <div class="force">
+  <div class="card"><div><h4>Valor não percebido</h4><div class="meter"><i class="f"></i><i class="f"></i><i class="f"></i></div></div><span class="small">Força: alta</span><p>Onboarding de 90 dias com marcos de ativação (alunos cadastrados no app, cobrança recorrente ativa, primeiro treino prescrito), campanhas de adoção de funcionalidades e relatórios de valor para o cliente.</p></div>
+  <div class="card"><div><h4>Saúde do negócio do cliente</h4><div class="meter"><i class="f"></i><i class="f"></i><i></i></div></div><span class="small">Força: média, e é um terço do churn</span><p>A escola de gestão em vídeo, conteúdo de captação e retenção de alunos, benchmarks do estudo de mercado e as ferramentas de marketing da própria plataforma. Ajudar a academia a sobreviver é reter o cliente.</p></div>
+  <div class="card"><div><h4>Produto e experiência</h4><div class="meter"><i class="f"></i><i></i><i></i></div></div><span class="small">Força: intermediária</span><p>Voz do cliente organizada para Produto, comunicação de melhorias, promessa de venda alinhada ao que o produto entrega e conteúdo de ajuda. As avaliações públicas mostram espaço aqui: cerca de 3 em cada 10 clientes que reclamaram não voltariam a fazer negócio.</p></div>
+ </div>
+ <p style="margin-top:12px"><b>Alerta de risco com o CS:</b> queda de uso, inadimplência ou queda de alunos ativos disparam ao mesmo tempo um aviso para o CS e uma régua de reengajamento. O marketing produz os materiais que o CS usa nessas conversas.</p>
+
+ <p class="sub">3.8 Expansão: do sinal à cadência</p>
+ <p>O CRM é o centro da expansão. RevOps e CS indicam os sinais de uso; o marketing transforma cada sinal em segmento, jornada e mensagem, garantindo posicionamento e tom de voz.</p>
+ <div class="exp">
+  <div class="card"><b>1 · TIPOS</b><p>Upgrade de plano quando o negócio cresce em alunos; módulos, como pagamentos (Tecnofit Way), clube de benefícios, IA e controle de acesso; novas unidades nas redes; mais acessos para a equipe. A validar com RevOps.</p></div>
+  <div class="card"><b>2 · SINAIS</b><p>Alunos ativos perto do limite do plano, unidade nova anunciada, cobranças feitas fora da plataforma, uso intenso de agenda e treinos, cliente promotor no NPS.</p></div>
+  <div class="card"><b>3 · JORNADA</b><p>Um segmento pronto no CRM para cada tipo, com a oferta chegando depois de um momento de valor.</p></div>
+  <div class="card"><b>4 · CADÊNCIA</b><p>E-mail, WhatsApp e mensagens no produto escritos pelo marketing. Ticket alto vai para conversa com o CS; ticket baixo, para upgrade direto.</p></div>
+ </div>
+ <p class="small" style="margin-top:10px">KPIs deste bloco: ativação em até 90 dias, churn de clientes e de receita no mid-market, NRR, adoção das funcionalidades-chave e receita de expansão.</p>
+
+ <div class="conn"><span class="mono">CONECTA COM</span>
+  <div class="flow">
+   <div class="node here"><b>Bloco 3</b><span>Menos churn e mais expansão</span></div><span class="arr">→</span>
+   <a class="node" href="#avaliacao"><b>Avaliação física</b><span>Reduz a aquisição necessária na conta dos 44%</span></a><span class="arr">→</span>
+   <a class="node" href="#treino-a"><b>Bloco 1</b><span>Promotores alimentam o programa de indicação</span></a>
+  </div>
+ </div>
+</div></section>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovt"><div class="box" id="box"></div></div>
+
+<section class="band" id="fontes"><div class="in">
+ <details class="src"><summary><h2 style="font-size:32px;display:inline">Fontes</h2><span class="mono">ver as 14 fontes</span></summary>
+ <ul style="margin-top:18px;columns:2;column-gap:32px">
+  <li><a href="https://www.tecnofit.com.br/blog/podcast-gestao-de-academia-com-dados/">Blog Tecnofit · episódio do Giro Fit sobre gestão com dados</a></li>
+  <li><a href="https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital/">NeoFeed · ABC Fitness compra a Next Fit</a></li>
+  <li><a href="https://totalpass.com/br/blog/para-academias/software-para-academia/">TotalPass · comparativo de sistemas para academia</a></li>
+  <li><a href="https://www.reclameaqui.com.br/compare/tecnofit">Reclame Aqui · Tecnofit</a></li>
+  <li><a href="https://www.reclameaqui.com.br/compare/pacto-solucoes/">Reclame Aqui · Pacto Soluções</a></li>
+  <li><a href="https://www.reclameaqui.com.br/paynext-intermediacao/reclamacao-sobre-sistema-nextfit-usabilidade-ruim-cobrancas-abusivas-e-falta-de-melhorias_MLWaqt5OKfKvLEg_/">Reclame Aqui · relato sobre a Next Fit</a></li>
+  <li><a href="https://apps.apple.com/app/id1109478634">App Store · app do aluno Tecnofit</a></li>
+  <li><a href="https://www.tecnofit.com.br/">Site da Tecnofit</a></li>
+  <li><a href="https://www.tecnofit.com.br/educacao/materiais-gratuitos/">Materiais gratuitos da Tecnofit</a></li>
+  <li><a href="https://www.tecnofit.com.br/educacao/blog-tecnofit/">Blog da Tecnofit</a></li>
+  <li><a href="https://www.youtube.com/channel/UCgs_GoDRixCcRXyqX47u7Tw">Canal da Tecnofit no YouTube</a></li>
+  <li><a href="https://www.nextfit.com.br/">Site da Next Fit</a></li>
+  <li><a href="https://www.glofox.com/">Site da Glofox</a></li>
+  <li><a href="https://www.facebook.com/ads/library/">Biblioteca de Anúncios da Meta</a></li>
+ </ul>
+ </details>
+ <p class="small" style="margin-top:20px">Consultas feitas em dezembro de 2026. Nenhum número interno da Tecnofit foi usado além dos que a própria empresa publicou.</p>
+</div></section>
+
+<script>
+{
+const P=[
+ {n:'Tecnofit hoje',c:'#f3e97a',x:52,y:74,cls:'now',s:'Sistema com muitas funcionalidades',good:['Soluções por formato: Gym, Box, Studio e Personal','App do aluno com nota 4,9','Cases de crescimento com número','Pagamentos integrados (Tecnofit Way)','Reclame Aqui 8,1, reputação Ótima'],bad:['Comunica funcionalidades e preço','Descrição e número de clientes diferentes em cada canal','O ecossistema não aparece na comunicação','Poucos anúncios ativos, numa dor só'],perc:'Sistema completo, bem avaliado pelo aluno e com bom atendimento. A marca é lembrada por controle e funcionalidades, não pelo crescimento que gera.'},
+ {n:'ABC Next',c:'#c9b8f0',x:22,y:70,s:'Simplicidade para pequenos e médios',good:['Marketing guiado por dor, como inadimplência','Autoridade, com mentoria de Joel Jota','Braço educacional: Next Fit Academy','Base de cerca de 20 mil clientes no Brasil'],bad:['Foco em pequenas e médias academias','Relatos públicos de multa de rescisão de 50%','Agora parte de um grupo global, o que pode gerar dúvida em clientes'],perc:'O sistema popular e simples do pequeno gestor. Nas reclamações, aparece como contrato rígido e pouco flexível.'},
+ {n:'ABC Evo',c:'#a9d3f0',x:84,y:68,s:'Gestão para grandes redes',good:['Atende grandes redes, como Bodytech e Bio Ritmo','Relatórios e automações de comunicação'],bad:['Distante do independente e do estúdio'],perc:'O sistema robusto das grandes redes. Para o independente, parece caro e grande demais.'},
+ {n:'Pacto',c:'#f1d3bf',x:66,y:52,s:'Sistema completo com foco em vendas',good:['Vendas e relacionamento com o aluno','Atende várias modalidades'],bad:['Pouca diferenciação de marca percebida','Sem reputação definida no Reclame Aqui (19 reclamações no período)'],perc:'Mais um sistema completo, sem um traço de marca que o comprador consiga repetir.'},
+ {n:'Mindbody e Glofox',c:'#dcd9a6',x:17,y:20,mx:24,my:9,s:'Referências de fora: crescimento',good:['Mindbody: marketplace que dá exposição aos estúdios','Glofox: app com a marca do estúdio e conteúdo de comunidade','Ambos prometem crescimento, não só gestão'],bad:['Pouca presença no Brasil','Focados em estúdios'],perc:'Plataformas para fazer o estúdio crescer. Referência de posicionamento, mas quase ausentes no Brasil.'},
+ {n:'Tecnofit proposta',c:'#151515',x:52,y:22,cls:'goal',s:'Sistema que faz o negócio crescer',good:['Promessa de crescimento para todos os portes','Ecossistema mostrado na prática: quem gere, quem ensina, quem treina','Cases com número por tier'],bad:['Exige alinhar a mensagem em todos os canais','Exige provas de crescimento atualizadas'],perc:'Onde a Tecnofit quer ser percebida: o sistema brasileiro que ajuda o negócio fitness a crescer, de qualquer tamanho.'}
+];
+const g=document.getElementById('dots'),ov=document.getElementById('ov'),box=document.getElementById('box');
+const esc=t=>String(t).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+g.innerHTML=P.map((p,i)=>`<button class="dot ${p.cls||''}" style="--x:${p.x}%;--y:${p.y}%;--mx:${p.mx??Math.min(Math.max(p.x,24),76)}%;--my:${p.my??p.y}%" data-i="${i}" aria-haspopup="dialog"><i style="background:${p.c}"></i><span>${esc(p.n)}<small>${esc(p.s)}</small></span></button>`).join('');
+let last=null;
+function open(i){const p=P[i];last=document.activeElement;box.innerHTML=`<button class="x" id="cls">Fechar</button><span class="ini" style="display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:${p.c};font:600 16px 'Inter Tight'">${esc(p.n.slice(0,2))}</span><h3 id="ovt" style="margin-top:12px">${esc(p.n)}</h3><p style="color:#5d5b57">${esc(p.s)}</p><div class="row"><div><h4>Faz bem</h4><ul>${p.good.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Não faz bem</h4><ul>${p.bad.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div><div class="row"><div style="grid-column:1/-1"><h4>Como é percebido</h4><p>${esc(p.perc)}</p></div></div>`;ov.classList.add('on');document.getElementById('cls').focus();document.getElementById('cls').onclick=close}
+function close(){ov.classList.remove('on');last&&last.focus()}
+g.addEventListener('click',e=>{const b=e.target.closest('.dot');if(b)open(+b.dataset.i)});
+ov.addEventListener('click',e=>{if(e.target===ov)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('on'))close()});
+}
+</script>
+</body>
+</html>
